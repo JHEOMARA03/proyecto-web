@@ -1,0 +1,6 @@
+{
+  "posts": [
+    {"id": 1, "title": "Hola mundo", "body": "Esta es una entrada desde el JSON local."},
+    {"id": 2, "title": "Segundo post", "body": "Más contenido de ejemplo."}
+  ]
+}

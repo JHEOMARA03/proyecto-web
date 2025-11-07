@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; margin: 20px; color:#111; background:#f7f9fc; }
+header h1 { color:#0b3d91; }
+#posts { margin-top:10px; }
+.post { background:#fff; padding:12px; margin-bottom:8px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+#title, #body { width:100%; margin:6px 0; padding:8px; }
+button { background:#0b3d91; color:#fff; border:none; padding:8px 12px; border-radius:6px; cursor:pointer; }
+button:hover { opacity:0.9; }
+body { font-family: Arial, sans-serif; margin: 20px; color:#111; background:#f7f9fc; }
+header h1 { color:#0b3d91; }
+#posts { margin-top:10px; }
+.post { background:#fff; padding:12px; margin-bottom:8px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+#title, #body { width:100%; margin:6px 0; padding:8px; }
+button { background:#0b3d91; color:#fff; border:none; padding:8px 12px; border-radius:6px; cursor:pointer; }
+button:hover { opacity:0.9; }
